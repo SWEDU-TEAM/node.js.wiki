@@ -17,12 +17,11 @@ http.createServer(function(req, res){
 console.log('Server running at http://'+hostname+':'+port);
 ```
 
-## 실행콘솔
+## 실행(웹스톰)
 ![stage2-3](https://user-images.githubusercontent.com/23625092/29600338-3145db4a-8810-11e7-8342-95d62cb613c4.PNG)
-## 실행화면 ( 웹브라우저 )
-![stage2-3](https://user-images.githubusercontent.com/23625092/29600338-3145db4a-8810-11e7-8342-95d62cb613c4.PNG)
-## 실행화면 ( cmd 창)
+## 실행(cmd창)
 ![stage2-4](https://user-images.githubusercontent.com/23625092/29600332-28394f3c-8810-11e7-939f-80c90fe201ae.PNG)
-
+## 실행화면 ( 웹브라우저 )
+![stage2-5](https://user-images.githubusercontent.com/23625092/29600330-23b1e960-8810-11e7-982d-3a9510892419.PNG)
 
 
