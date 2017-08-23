@@ -1,5 +1,6 @@
 ### 웹스톰(Web-Storm)![stage2-6](https://user-images.githubusercontent.com/23625092/29599967-fa379e88-880d-11e7-9a5b-3ace27d2145d.PNG)
-
+-HTML, CSS, JavaScript등 Client Side 개발을 주로 할 수 있는 통합개발환경(IDE)
+-Node.js와 같은 JavaScript를 통한 서버 구현 기술이 나오면서 WebStorm을 통해 Server Side개발도 가능
 ### IDE 프로젝트 개발환경
 ![statge2](https://user-images.githubusercontent.com/23625092/29600253-cf42b940-880f-11e7-8b21-071ee8ce48aa.png)
 
