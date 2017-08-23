@@ -14,6 +14,8 @@ javascript
 ### 주요기능소개
 nodejs는 javascript를 웹 브라우저에서 독립시킬 수 있기에 이를 활용하여 서버를 만들 수 있습니다.
 
+### 내부사항
+
 ![c1](https://user-images.githubusercontent.com/23625092/29595862-febbe4dc-87f4-11e7-8a3f-35595b03b592.PNG)
 
 ![1](https://user-images.githubusercontent.com/23625092/29595881-1f3f89e8-87f5-11e7-8a8f-9a41bbbd8c2c.JPG)
