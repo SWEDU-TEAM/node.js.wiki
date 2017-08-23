@@ -14,4 +14,8 @@
 ![s2-2](https://user-images.githubusercontent.com/23625092/29603373-ee0a29ee-881e-11e7-979d-2f422ca4ea4e.PNG)
 
 ### Hello World를 찍자!!
+nodejs 파일 중에서 hello world.js 발견!!!
+
 ![hello](https://user-images.githubusercontent.com/23625092/29604599-ff314d8e-8822-11e7-8143-4e069bd280d2.PNG)
+![hello2](https://user-images.githubusercontent.com/23625092/29604677-3ad0641a-8823-11e7-8bba-67bae25ed976.PNG)
+
