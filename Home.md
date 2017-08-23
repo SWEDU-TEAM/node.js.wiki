@@ -6,8 +6,10 @@
 
 nodej는 자바스크립트 엔진 ‘V8’ 위에서 동작하는 이벤트 처리 I/O 프레임워크다.
 
-사용언어 : javascript
+### 사용언어 
+javascript
 
+### 주요기능소개
 nodejs는 javascript를 웹 브라우저에서 독립시킬 수 있기에 이를 활용하여 서버를 만들 수 있습니다.
 
 ![c1](https://user-images.githubusercontent.com/23625092/29595862-febbe4dc-87f4-11e7-8a3f-35595b03b592.PNG)
