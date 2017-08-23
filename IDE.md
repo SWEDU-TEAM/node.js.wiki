@@ -1,5 +1,3 @@
-## IDE
-
 ### 웹스톰(Web-Storm)![stage2-6](https://user-images.githubusercontent.com/23625092/29599967-fa379e88-880d-11e7-9a5b-3ace27d2145d.PNG)
 
 ### IDE 프로젝트 개발환경
