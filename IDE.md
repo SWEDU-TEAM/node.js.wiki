@@ -6,6 +6,8 @@
 
 ![s2-1](https://user-images.githubusercontent.com/23625092/29603372-ee064e5a-881e-11e7-94e4-3b32cf69bb34.PNG)
 
+--gcc 4.9.4.이상
+
 실제 official document에 있는 js파일을 test 대신에 넣어서 빌드한다.
 ![s2-3](https://user-images.githubusercontent.com/23625092/29603636-d238f38e-881f-11e7-9e72-638f43caab6e.PNG)
 
