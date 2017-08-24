@@ -1,4 +1,4 @@
-# node.JS
+# node.JS(오소조)
 
 ![f1](https://user-images.githubusercontent.com/23625092/29654544-99bbbbbc-88e8-11e7-843f-354d64cb7c30.PNG)
 
