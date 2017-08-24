@@ -18,8 +18,6 @@ nodejs는 javascript를 웹 브라우저에서 독립시킬 수 있기에 이를
 
 ![1](https://user-images.githubusercontent.com/23625092/29595881-1f3f89e8-87f5-11e7-8a8f-9a41bbbd8c2c.JPG)
 
-![2](https://user-images.githubusercontent.com/23625092/29595882-1f6e7500-87f5-11e7-82b5-00c59ffb67ca.JPG)
-
 ## 서버를 만들자!!
 
 호스트네임 & 포트를 설정하고
